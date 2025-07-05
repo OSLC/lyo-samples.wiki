@@ -2,8 +2,8 @@ This page attempts to coordinate ports used by various OSLC samples to allow run
 
 | Port | App        |
 |------|------------|
+| 8181 | ninacrm |
 | 8800 | refimpl-rm |
 | 8801 | refimpl-cm |
 | 8802 | refimpl-qm |
 | 8803 | refimpl-am |
-| 8181 | ninacrm |
